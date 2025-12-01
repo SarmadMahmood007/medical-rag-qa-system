@@ -1,0 +1,31 @@
+# Core RAG Dependencies
+langchain==0.1.0
+langchain-community==0.0.13
+langchain-google-genai==0.0.6
+
+# Vector Stores
+faiss-cpu==1.8.0
+chromadb==0.4.22
+
+# Embeddings
+sentence-transformers==2.3.1
+
+# Google Gemini API
+google-generativeai==0.3.2
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.3
+
+# UI Framework
+streamlit==1.29.0
+gradio==4.13.0
+
+# Utilities
+python-dotenv==1.0.0
+pypdf==3.17.4
+tqdm==4.66.1
+
+# Evaluation
+rouge-score==0.1.2
+bert-score==0.3.13
